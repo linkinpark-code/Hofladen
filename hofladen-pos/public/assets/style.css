@@ -1,0 +1,33 @@
+:root { --green:#7aa093; --dark:#2f3b3a; --light:#f4f6f5; }
+*{box-sizing:border-box} body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#fff;color:#222}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:#fff;border-bottom:1px solid #ddd}
+.brand{font-weight:700}
+.paytabs .tab{margin-right:8px;background:var(--green);border:none;color:#fff;padding:8px 12px;border-radius:0px;cursor:pointer}
+.user a{color:var(--dark);text-decoration:none}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;padding:16px}
+.left .search{display:flex;gap:8px}
+.left .results{border:1px solid #ddd;border-radius:0px;margin-top:8px}
+.result-row{display:flex;justify-content:space-between;align-items:center;padding:8px;border-top:1px solid #eee}
+.result-row:first-child{border-top:none}
+.muted{color:#666;margin-left:8px}
+.qty{width:90px}
+.right h2{margin:0 0 8px}
+.cart{width:100%;border-collapse:collapse;margin-bottom:10px}
+.cart th,.cart td{border-bottom:1px solid #eee;padding:6px}
+.checkout .row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.checkout input,.checkout select{flex:1;padding:6px}
+.primary{background:var(--green);color:#fff;border:none;padding:10px;border-radius:0px;cursor:pointer}
+.secondary{margin-left:8px;background:#eee;border:none;padding:10px;border-radius:0px}
+.link{background:none;border:none;color:#b00;cursor:pointer}
+.totals{margin-top:6px;text-align:right}
+.totals .grand{font-size:1.2em;font-weight:700}
+.status{padding:10px 16px;border-top:1px solid #eee;color:#555}
+
+body.login{display:flex;min-height:100vh;align-items:center;justify-content:center;background:var(--light)}
+.login-box{background:#fff;border:1px solid #ddd;border-radius:0px;padding:24px;width:320px}
+.login-box h1{margin-top:0}
+.login-box label{display:block;margin:10px 0 4px}
+.login-box input{width:100%;padding:8px;border:1px solid #ccc;border-radius:0px}
+.login-box button{margin-top:12px;width:100%;padding:10px;background:var(--green);color:#fff;border:none;border-radius:0px}
+.error{background:#fdecea;color:#a40000;border:1px solid #f5c2c2;padding:8px;border-radius:0px;margin:6px 0}
+.inline{display:inline}
